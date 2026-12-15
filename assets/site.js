@@ -53,15 +53,7 @@ function submitApplyForm(){
     body: (function(o){var p=new URLSearchParams();p.set('sheet','인수사이트');p.set('사이트','김해과외');p.set('_form','상담신청');p.set('이름',o.name||'');p.set('연락처',o.phone||'');p.set('학년',o.grade||'');p.set('과목',o.subject||'');p.set('내용',o.message||'');p.set('신청페이지',location.href);return p;})({ site: '김해과외', name: name.value.trim(), phone: phone.value.trim(), grade: gradeVal, subject: subjectVal, message: messageVal })
   }).catch(function(err){ console.error('구글시트 전송 실패:', err); });
 
-  if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(summary).then(function(){
-      alert('신청 내용이 복사되었습니다.\n카카오톡 오픈채팅에 붙여넣기(꾹 눌러서 붙여넣기) 해주세요!');
-    }).catch(function(){
-      alert('아래 오픈채팅에서 다음 내용으로 신청해주세요:\n\n' + summary);
-    });
-  } else {
-    alert('아래 오픈채팅에서 다음 내용으로 신청해주세요:\n\n' + summary);
-  }
+  alert('신청이 접수되었습니다.\n확인 후 빠르게 연락드리겠습니다.');
 }
 
 let helpSelectedSubject = '';
