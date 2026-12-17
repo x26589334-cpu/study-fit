@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://study-fit.co.kr/sitemap.xml
 Sitemap: https://study-fit.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:6f84c7ae772411e9eb00e92f29e1be88f9a175795b3c591ca501e9f4f153a320:NL+/hHI9BCi+CkEzk7qTug==
