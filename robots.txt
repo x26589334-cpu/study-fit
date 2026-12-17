@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://study-fit.co.kr/sitemap.xml
+Sitemap: https://study-fit.co.kr/sitemap-schools.xml
