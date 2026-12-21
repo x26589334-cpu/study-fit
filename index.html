@@ -102,6 +102,7 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/fix.css?v=20261217f">
+<style id="tc-style">.tc-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-bottom:10px}.tc-lab{font-size:12.5px;font-weight:700;color:var(--coral-dark);margin-right:4px}.tc-f{font:inherit;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--paper);color:var(--navy);border:1px solid var(--line);cursor:pointer}.tc-f.on,.tc-f:hover{background:var(--navy);color:#fff;border-color:var(--navy)}.tc-count{text-align:center;color:var(--slate);font-size:13.5px;margin:14px 0 22px}.tc-card{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}.tc-card:hover{border-color:var(--coral-dark);transform:translateY(-2px)}.tc-top{display:flex;gap:12px;align-items:center}.tc-badge{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:var(--coral-light);color:var(--coral-dark);display:grid;place-items:center;font-weight:800;font-size:16px}.tc-subj{font-size:12.5px;font-weight:700;color:var(--coral-dark);margin-bottom:2px}.tc-card h3{font-size:17px;margin:0;color:var(--navy)}.tc-card p{font-size:14px;line-height:1.65;color:var(--slate);margin:0}.tc-tags{display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 0;padding:0}.tc-tags li{list-style:none;font-size:12px;padding:4px 10px;border-radius:999px;background:var(--cream,#f7f5f0);color:var(--navy)}.tc-more-wrap{text-align:center;margin-top:28px}.tc-more{font:inherit;font-weight:700;font-size:14.5px;padding:15px 30px;border-radius:999px;background:var(--coral-dark);color:#fff;border:none;cursor:pointer}.tc-more[hidden]{display:none}</style>
 </head>
 <body>
 
@@ -109,7 +110,7 @@
   <div class="wrap nav">
     <a class="logo" href="/"><span class="logo-mark">김</span>김해과외</a>
     <nav class="nav-links">
-      <a href="/schools.html">학교안내</a>
+      <a href="/schools.html">학교별 과외</a>
       <a href="/roadmap.html">학년별 커리큘럼</a>
       <a href="/about.html">선생님·진행절차</a>
       <a href="/news.html">뉴스</a>
@@ -123,7 +124,7 @@
     </div>
   </div>
   <nav class="mobile-nav" id="mobileNav">
-    <a href="/schools.html">학교안내</a>
+    <a href="/schools.html">학교별 과외</a>
     <a href="/roadmap.html">학년별 커리큘럼</a>
     <a href="/about.html">선생님·진행절차</a>
     <a href="/news.html">뉴스</a>
@@ -264,31 +265,7 @@
   </div>
 </section>
 
-<section id="areas" class="section-alt">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow-line">GIMHAE</div>
-      <h2>김해시<br>어디서나 동일한 커리큘럼</h2>
-      <p>장유·내외동 신도심부터 진영읍, 북부동·활천동·회현동 원도심, 주촌면·대동면·진례면·한림면·생림면·상동면 같은 면 지역까지, 화상으로 동일한 커리큘럼을 받을 수 있습니다. 학원이 밀집한 신도심이든, 학원이 가까이 없는 지역이든 서울과 동일한 선생님, 동일한 커리큘럼으로 초등 기초부터 중고등 내신까지 준비할 수 있습니다. 김해 초등과외로 기초 학습 습관을 잡고, 김해 중등과외로 첫 내신을, 김해 고등과외로 과목 선택과 등급 관리까지 한 곳에서 이어서 챙길 수 있습니다. 김해 과외비용은 학년·과목에 따라 다르니 상담 시 정확히 안내해드립니다.</p>
-    </div>
-    <div class="region-grid">
-      <a href="#apply">장유동</a>
-      <a href="#apply">내외동</a>
-      <a href="#apply">북부동</a>
-      <a href="#apply">삼계동</a>
-      <a href="#apply">율하동</a>
-      <a href="#apply">활천동</a>
-      <a href="#apply">회현동</a>
-      <a href="#apply">진영읍</a>
-      <a href="#apply">주촌면</a>
-      <a href="#apply">대동면</a>
-      <a href="#apply">진례면</a>
-      <a href="#apply">한림면</a>
-      <a href="#apply">생림면</a>
-      <a href="#apply">상동면</a>
-    </div>
-  </div>
-</section>
+
 
 <section class="section-alt" id="schools-teaser">
   <div class="wrap">
@@ -333,7 +310,27 @@
       <div class="point-card"><div class="point-icon">⌨</div><h3>코딩</h3><p>블록코딩부터 파이썬까지, 학교 정보 교과와 연계해 기초부터 차근차근 지도합니다.</p></div>
     </div>
   </div>
+</section><!--홈선생님-->
+<section id="teachers-home">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-line">TEACHERS</div>
+      <h2>김해과외 선생님</h2>
+      <p>과목과 학년에 맞춰 1:1 화상으로 수업하는 선생님들입니다. 카드를 누르면 바로 상담으로 이어집니다.</p>
+    </div>
+    <div class="review-grid">
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 개념·문제풀이 · 초·중·고</div><h3>최O상 선생님</h3></div></div><p>김해과외의 수학 담당으로, 초·중·고 학생을 가르칩니다. 연세대학교에서 공학박사 학위를 받은 최O상 코치는 대구 북구 고성동 일대에서 수학 방문수업과 화상수업을 함께 진행합니다. 초등·중등에서 수학을 놓친 학생도 단계별로 하나씩 점검하며 이해 중심으로 이끌어, 작은 성취로 자신감을 쌓게 합니다. 매 수업 후 학부모 리포트와 3자 소통방으로 진도와 숙제를 꼼꼼히 관리하는 수학 과외 코치입니다.</p><ul class="tc-tags"><li>초·중·고</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">영어 내신 대비 · 초·중·고</div><h3>하O빈 선생님</h3></div></div><p>영어 개념부터 다시 잡아 주는 초·중·고 담당 선생님입니다. 국제학교 출신으로 토익·토플 영어에 강점을 지닌 코치입니다. 입시전문학원에서 초·중등 3년, 토플·토익·오픽 개인과외 경력을 쌓았으며, 초·중·고 학생을 위한 영어 화상수업을 진행합니다. 배경지식을 확장하는 설명과 다양한 자료로 독해·듣기 중심 수업을 이끌고, 매시간 단어 시험과 맞춤형 커리큘럼으로 중하위권 학생을 세심하게 관리합니다.</p><ul class="tc-tags"><li>초·중·고</li><li>영어</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">영어 개념·문제풀이 · 초·중·고·검정고시</div><h3>이O기 선생님</h3></div></div><p>김해과외의 영어 담당으로, 초·중·고·검정고시 학생을 가르칩니다. 캐나다 호텔 슈퍼바이저 출신의 글로벌 감각을 살려 밝고 유쾌하게 수업하는 영어 화상수업 코치입니다. 초3부터 고3까지 문법·독해·서술형은 물론 내신과 수능까지 학생 수준과 목표에 맞춰 단계별로 설계합니다. 청소년 코칭 지도 자격(TLC 3급)과 플래닝 코치 자격을 바탕으로 자기주도 학습과 진로 탐색을 함께 이끌며 성적 향상을 지도합니다.</p><ul class="tc-tags"><li>초·중·고</li><li>영어</li><li>검정고시</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">초·중·고 영어 담당</div><h3>임O라 선생님</h3></div></div><p>초·중·고 영어를 화상 1:1로 지도하는 김해과외 선생님입니다. 국제통상학과를 졸업하고 토익 885점의 영어 실력을 갖춘 유·초등 영어 화상 전문 코치입니다. 다정한 인상과 명랑한 목소리로 낯가리는 아이와도 빠르게 라포를 형성하며, 학년과 수준을 고려한 맞춤 커리큘럼과 영어 게임·다양한 콘텐츠로 즐거운 수업을 진행합니다. 꼼꼼한 숙제 관리와 친절한 학부모 소통으로 만족도가 높습니다.</p><ul class="tc-tags"><li>초·중·고</li><li>영어</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 개념·문제풀이 · 초·중·고·검정고시</div><h3>박O하 선생님</h3></div></div><p>김해과외의 수학 담당으로, 초·중·고·검정고시 학생을 가르칩니다. 동아대학교 수학과를 졸업하고 학원·과외 경력 20년을 갖춘 수학 전문 화상수업 코치입니다. 초등 사고력부터 중·고등 내신 대비까지 지도하며, 모르는 문제는 끝까지 함께 풀어보는 즐거운 수업을 지향합니다. 학생 성향에 맞춘 맞춤 수업과 회원 관리 리포트로 학습 방향을 제시하며, 성적 향상 지도 경험이 풍부한 화상 수학 과외를 진행합니다.</p><ul class="tc-tags"><li>초·중·고</li><li>수학</li><li>검정고시</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">국</span><div><div class="tc-subj">국어·영어·수학 개념·문제풀이 · 초·중·고·검정고시</div><h3>송O훈 선생님</h3></div></div><p>김해과외의 국어·영어·수학 담당으로, 초·중·고·검정고시 학생을 가르칩니다. 경기 부천시 소사구 송내동·심곡본동과 원미구 심곡동·역곡동·상동에서 초·중·고 및 검정고시 수학 과외를 진행하는 방문·화상 수업 코치입니다. 사범대학교 수학교육과를 졸업해 정교사 2급과 한국사 1급 자격증을 보유하고 있으며, 10년간의 공교육 경력과 다수의 시험 출제 경험으로 출제 경향을 빠르게 파악합니다. 하위권부터 최상위권까지 문·이과 수학을 지도하고 검정고시와 진로·입시 지도까지 가능합니다.</p><ul class="tc-tags"><li>초·중·고</li><li>국어</li><li>영어</li><li>수학</li></ul></a>
+    </div>
+    <p style="text-align:center;margin-top:28px;"><a href="/about.html#teacher-list" style="display:inline-block;padding:13px 26px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none;">선생님 672명 전체 보기 →</a></p>
+  </div>
 </section>
+<!--/홈선생님-->
+
 
 <section id="why">
   <div class="wrap">
@@ -350,6 +347,61 @@
   </div>
 </section>
 
+<section id="areas" class="section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-line">GIMHAE</div>
+      <h2>김해시<br>어디서나 동일한 커리큘럼</h2>
+      <p>장유·내외동 신도심부터 진영읍, 북부동·활천동·회현동 원도심, 주촌면·대동면·진례면·한림면·생림면·상동면 같은 면 지역까지, 화상으로 동일한 커리큘럼을 받을 수 있습니다. 학원이 밀집한 신도심이든, 학원이 가까이 없는 지역이든 서울과 동일한 선생님, 동일한 커리큘럼으로 초등 기초부터 중고등 내신까지 준비할 수 있습니다. 김해 초등과외로 기초 학습 습관을 잡고, 김해 중등과외로 첫 내신을, 김해 고등과외로 과목 선택과 등급 관리까지 한 곳에서 이어서 챙길 수 있습니다. 김해 과외비용은 학년·과목에 따라 다르니 상담 시 정확히 안내해드립니다.</p>
+    </div>
+    <div class="region-grid">
+      <a href="#apply">장유동</a>
+      <a href="#apply">내외동</a>
+      <a href="#apply">북부동</a>
+      <a href="#apply">삼계동</a>
+      <a href="#apply">율하동</a>
+      <a href="#apply">활천동</a>
+      <a href="#apply">회현동</a>
+      <a href="#apply">진영읍</a>
+      <a href="#apply">주촌면</a>
+      <a href="#apply">대동면</a>
+      <a href="#apply">진례면</a>
+      <a href="#apply">한림면</a>
+      <a href="#apply">생림면</a>
+      <a href="#apply">상동면</a>
+    </div>
+  </div>
+</section>
+
+<!--홈FAQ-->
+<section id="faq-home" class="section-alt">
+  <div class="wrap" style="max-width:760px;">
+    <div class="section-head">
+      <div class="eyebrow-line">FAQ</div>
+      <h2>자주 묻는 질문</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">예비 중1·예비 고1인데 지금부터 준비해도 될까요?<span class="plus">+</span></div>
+        <div class="faq-a"><p>네, 겨울방학은 학년이 바뀌기 전 가장 여유 있게 준비할 수 있는 시기입니다. 예비 중1은 초등 과정에서 놓친 부분을 점검하고 중등 학습 습관을 미리 잡아두면 좋고, 예비 고1은 중학교 내신과는 다른 고등 내신·수능 체제에 맞춰 학습 방향을 미리 설정해두는 것이 중요합니다. 김해 학생들도 화상 수업으로 겨울방학 선행학습을 시작하실 수 있습니다.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">김해과외는 어느 학년까지 지도하나요?<span class="plus">+</span></div>
+        <div class="faq-a"><p>초1부터 고3까지 지도합니다. 초등 시기에는 국어·수학·영어 기초와 학습 습관을, 중고등 시기에는 자유학기제 활용부터 고교학점제 과목 선택·내신 관리까지 이어서 봐드립니다.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">초등 때부터 봐주신 선생님이 중고등학교 가서도 계속 봐주시나요?<span class="plus">+</span></div>
+        <div class="faq-a"><p>선생님과 학생의 호흡, 학교 일정 등을 고려해 가능한 경우 이어서 배정해드리며, 학년이 바뀌어 과목 전문성이 더 맞는 선생님이 있다면 상담을 통해 조정해드립니다.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">학습 진단은 어떻게 진행되나요? 비용이 드나요?<span class="plus">+</span></div>
+        <div class="faq-a"><p>학습 진단은 무료이며, 신청 후 1:1로 현재 학년 수준과 놓친 부분을 진단해드립니다. 결과를 바탕으로 학생에게 맞는 선생님과 커리큘럼을 상담 후 안내해드립니다.</p></div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:26px;"><a href="/faq.html" style="font-weight:700;color:var(--coral-dark);">자주 묻는 질문 26개 전체 보기 →</a></p>
+  </div>
+</section>
+<!--/홈FAQ-->
 <section id="apply" class="cta-section">
   <div class="wrap" style="max-width:640px;">
     <h2>우리 아이 학습 진단,<br>무료로 받아보세요</h2>
